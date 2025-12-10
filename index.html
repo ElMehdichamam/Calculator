@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+ 
+<div class="main">
+<div class="dis">
+  <input class="result" type="text" readonly id="dis">
+</div>
+<div class="all">
+  <button class="btn"  onclick="displayNum('1')">1</button>
+  <button  class="btn" onclick="displayNum('2')">2</button>
+  <button  class="btn" onclick="displayNum('3')">3</button>
+  <button  class="btn" onclick="displayNum('4')">4</button>
+  <button  class="btn" onclick="displayNum('5')">5</button>
+  <button  class="btn" onclick="displayNum('6')">6</button>
+  <button  class="btn" onclick="displayNum('7')">7</button>
+  <button  class="btn" onclick="displayNum('8')">8</button>
+  <button  class="btn" onclick="displayNum('+')" id="op">+</button>
+  <button  class="btn" onclick="displayNum('-')" id="op">-</button>
+  <button  class="btn" onclick="displayNum('0')">0</button>
+  <button  class="btn" onclick="displayNum('9')">9</button>
+  <button  class="btn" onclick="displayNum('*')" id="op">X</button>
+  <button  class="btn" onclick="displayNum('/')" id="op">/</button>
+  <button  class="btn" onclick="displayNum('.')" id="op">.</button>
+  <button  class="btn" onclick="Clear()" id="c">C</button>
+  <button  class="btn" onclick="Calculate()" id="eq">=</button>
+</div>
+</div>
+
+      <script src="app.js"></script>
+</body>
+</html>
